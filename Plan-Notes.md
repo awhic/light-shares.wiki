@@ -1,0 +1,1 @@
+Want to release first version (1.0.0) when multiquote service is fixed. From there, can start patches and minor updates, and document version changes in readme file.
